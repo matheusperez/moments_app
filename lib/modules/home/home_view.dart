@@ -7,6 +7,7 @@ import 'package:google_fonts/google_fonts.dart';
 import '../../core/ds/ds_bottom_navigation_widget.dart';
 import '../../core/routes/routes.dart';
 import 'package:go_router/go_router.dart';
+import '../../core/ds/ds_logo.dart';
 
 class HomeView extends StatefulWidget {
   const HomeView({super.key});
@@ -32,13 +33,7 @@ class _HomeViewState extends State<HomeView> {
               snap: true,
               expandedHeight: 50,
               backgroundColor: Colors.white,
-              title: Text(
-                'Moments',
-                style: GoogleFonts.schoolbell(
-                  fontSize: 20,
-                  fontWeight: FontWeight.bold,
-                ),
-              ),
+              title: DsLogo(),
               actions: [
                 IconButton(
                   onPressed: () {

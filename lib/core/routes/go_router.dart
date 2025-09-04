@@ -6,7 +6,10 @@ import 'package:moments_app/modules/home/home_view.dart';
 
 final GoRouter router = GoRouter(
   routes: [
-    GoRoute(path: Routes.root, builder: (context, state) => const SplashView()),
+    GoRoute(
+        name: Routes.root,
+        path: Routes.root,
+        builder: (context, state) => const SplashView()),
     GoRoute(
         path: Routes.login, builder: (context, state) => const SignInView()),
     GoRoute(path: Routes.home, builder: (context, state) => const HomeView()),

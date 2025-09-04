@@ -1,13 +1,15 @@
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
 import 'modules/home/home_view.dart';
+import 'core/routes/go_router.dart';
 
 class MyApp extends StatelessWidget {
   const MyApp({super.key});
 
   @override
   Widget build(BuildContext context) {
-    return MaterialApp(
+    return MaterialApp.router(
+      routerConfig: router,
       title: 'Flutter Demo',
       debugShowCheckedModeBanner: true,
       theme: ThemeData(
@@ -17,11 +19,6 @@ class MyApp extends StatelessWidget {
         primaryColor: Colors.pink,
         secondaryHeaderColor: Colors.green,
         textTheme: GoogleFonts.latoTextTheme(),
-      ),
-      home: const SafeArea(
-        bottom: false,
-        top: false,
-        child: HomeView(),
       ),
     );
   }
